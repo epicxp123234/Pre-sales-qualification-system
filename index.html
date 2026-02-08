@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Lead Monitoring System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background-color: #f9f9f9; /* Light grey background for a cozy, understated feel */
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 60px 40px; /* Increased padding for a more spacious, cozy layout */
+            background-color: #ffffff; /* White content area for contrast */
+            box-shadow: 0 0 20px rgba(0,0,0,0.05); /* Subtle shadow for depth and elegance */
+            border-radius: 8px; /* Soft corners for a modern touch */
+        }
+        .section {
+            margin-bottom: 80px; /* More spacing for breathing room */
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .section.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif; /* Elegant serif font for headings to evoke high-end sophistication */
+            font-weight: 700;
+            margin-bottom: 30px;
+            color: #001122; /* Dark Navy */
+            letter-spacing: 0.5px; /* Slight letter spacing for elegance */
+        }
+        h1 {
+            font-size: 2.8rem;
+            text-align: center;
+            line-height: 1.2;
+        }
+        h2 {
+            font-size: 2.2rem;
+        }
+        h3 {
+            font-size: 1.7rem;
+        }
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 15px;
+            padding-left: 10px;
+            border-left: 3px solid #e0e0e0; /* Subtle grey border for list items, adding structure */
+        }
+        .icon {
+            width: 28px;
+            height: 28px;
+            margin-right: 15px;
+            vertical-align: middle;
+            color: #001122; /* Match headings for cohesion */
+        }
+        .hero {
+            text-align: center;
+            padding: 80px 0 60px 0; /* More padding for emphasis */
+        }
+        .contact {
+            text-align: center;
+            font-weight: 500;
+            padding: 40px 0;
+        }
+        .contact-button {
+            display: inline-block;
+            background-color: #007bff; /* Electric Blue for tech accent */
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s;
+            font-family: 'Source Sans Pro', sans-serif;
+            font-weight: 500;
+        }
+        .contact-button:hover {
+            background-color: #0056b3; /* Slightly darker blue */
+        }
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #e0e0e0; /* Subtle grey border */
+            margin-top: 80px;
+            font-style: italic; /* Slight italic for a refined touch */
+            color: #666; /* Muted grey for understated elegance */
+        }
+        /* Subtle tech element: Add a faint grid pattern or code-like background, but keep minimal */
+        .container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: radial-gradient(circle at 1px 1px, rgba(0,0,0,0.03) 1px, transparent 0);
+            background-size: 20px 20px;
+            pointer-events: none;
+            border-radius: 8px;
+        }
+        .container {
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <section class="section hero">
+            <h1>An email-based system designed to catch leads before they silently go cold.</h1>
+            <p>Most follow-ups aren’t missed because people forget — they’re missed because silence looks normal until it’s too late.</p>
+        </section>
+
+        <section class="section">
+            <h2>The Problem</h2>
+            <p>Email threads slowly lose urgency. Replies get shorter. Pricing conversations stall. Silence happens after engagement. By the time people notice, the deal is already dead.</p>
+            <p>This happens even to organized people. Calendars and CRMs don’t catch subtle signals. Humans end up acting as “signal detectors” manually.</p>
+        </section>
+
+        <section class="section">
+            <h2>What This System Is</h2>
+            <p>This is a private, email-specific system. Built to monitor ongoing email conversations. It does not replace email. It does not require complex CRM setup.</p>
+            <p>The system exists to notice what humans usually notice too late.</p>
+        </section>
+
+        <section class="section">
+            <h2>How the System Works</h2>
+            <ul>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>Incoming and outgoing email threads are logged.</li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>The system observes patterns over time, including tone shifts, shorter or delayed replies, pricing-related language, and silence after engagement.</li>
+                <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-2.5L13.732 4c-.77-.833-1.964-.833-2.732 0L3.732 16.5c-.77.833.192 2.5 1.732 2.5z"/></svg>When these signals appear, the system overrides normal follow-up schedules, flags the conversation as needing immediate attention, and prevents it from quietly sitting with a future follow-up date.</li>
+            </ul>
+            <p>No manual scanning. No extra rules to maintain. No constant checking inboxes.</p>
+        </section>
+
+        <section class="section">
+            <h2>What Makes It Different</h2>
+            <p>This is not a reminder tool. Not a generic follow-up scheduler. Not a traditional CRM.</p>
+            <p>Instead, it reacts to behavioral signals inside email. It prioritizes conversations dynamically. It helps people act at the right moment, not just the planned moment.</p>
+        </section>
+
+        <section class="section">
+            <h2>Who It’s For</h2>
+            <ul>
+                <li>Solo operators</li>
+                <li>Small teams</li>
+                <li>People who live inside email</li>
+                <li>Anyone managing leads without heavy CRM workflows</li>
+            </ul>
+            <p>Not designed for large enterprises. Not a mass-market product (yet).</p>
+        </section>
+
+        <section class="section">
+            <h2>Current Status</h2>
+            <p>This is an early-stage system. Currently used privately and refined. Not publicly launched. Still learning from real conversations.</p>
+        </section>
+
+        <section class="section contact">
+            <h3>Contact</h3>
+            <p>If this problem is familiar and you’d like to talk, you can reach me at: <a href="mailto:abhijeet9411singh@gmail.com" class="contact-button">abhijeet9411singh@gmail.com</a></p>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>Built to solve a problem before it becomes visible.</p>
+    </footer>
+
+    <script>
+        // Simple scroll animation using Intersection Observer
+        const sections = document.querySelectorAll('.section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
